@@ -1,0 +1,282 @@
+{
+  "id": "01a2b822-9142-7491-9e60-528c5429812b",
+  "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+  "parent_run_id": null,
+  "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b",
+  "name": "Fault injection · missing availability",
+  "run_type": "chain",
+  "start_time": "2026-12-27 15:33:22.882729+00:00",
+  "end_time": "2026-12-27 15:33:24.560046+00:00",
+  "inputs": {
+    "key": "1",
+    "text": "My refrigerator is not cooling. Near Central Mall. Please come at 9 AM.",
+    "visit": {
+      "slot": "09:00",
+      "tech": 1,
+      "status": "pending",
+      "details": null,
+      "awaiting": null,
+      "appliance": "Refrigerator"
+    },
+    "available": {
+      "11:00": [],
+      "14:00": [
+        3
+      ],
+      "16:00": [
+        3
+      ]
+    },
+    "next_customer": "Sara Roy"
+  },
+  "outputs": {},
+  "tags": [],
+  "error": "AvailabilityError('Missing availability for the requested time. No booking made.')",
+  "child_runs": [
+    {
+      "id": "01a2b822-9143-74af-8860-3485dc1551b5",
+      "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+      "parent_run_id": "01a2b822-9142-7491-9e60-528c5429812b",
+      "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b.20261227T153322883110Z01a2b822-9143-74af-8860-3485dc1551b5",
+      "name": "calling",
+      "run_type": "chain",
+      "start_time": "2026-12-27 15:33:22.883110+00:00",
+      "end_time": "2026-12-27 15:33:22.883236+00:00",
+      "inputs": {
+        "visit": {
+          "slot": "09:00",
+          "tech": 1,
+          "status": "pending",
+          "details": null,
+          "awaiting": null,
+          "appliance": "Refrigerator"
+        },
+        "key": "1",
+        "text": "My refrigerator is not cooling. Near Central Mall. Please come at 9 AM.",
+        "available": {
+          "11:00": [],
+          "14:00": [
+            3
+          ],
+          "16:00": [
+            3
+          ]
+        },
+        "next_customer": "Sara Roy"
+      },
+      "outputs": {
+        "action": "collect",
+        "path": [
+          "Calling agent"
+        ],
+        "method": "Keypad"
+      },
+      "tags": [
+        "graph:step:1"
+      ],
+      "error": null,
+      "child_runs": [
+        {
+          "id": "01a2b822-9143-74af-8860-3486681c4d34",
+          "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+          "parent_run_id": "01a2b822-9143-74af-8860-3485dc1551b5",
+          "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b.20261227T153322883110Z01a2b822-9143-74af-8860-3485dc1551b5.20261227T153322883191Z01a2b822-9143-74af-8860-3486681c4d34",
+          "name": "RunnableCallable",
+          "run_type": "chain",
+          "start_time": "2026-12-27 15:33:22.883191+00:00",
+          "end_time": "2026-12-27 15:33:22.883224+00:00",
+          "inputs": {},
+          "outputs": {},
+          "tags": [
+            "seq:step:3"
+          ],
+          "error": null,
+          "child_runs": []
+        }
+      ]
+    },
+    {
+      "id": "01a2b822-9143-74af-8860-3487685676cb",
+      "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+      "parent_run_id": "01a2b822-9142-7491-9e60-528c5429812b",
+      "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b.20261227T153322883345Z01a2b822-9143-74af-8860-3487685676cb",
+      "name": "detail",
+      "run_type": "chain",
+      "start_time": "2026-12-27 15:33:22.883345+00:00",
+      "end_time": "2026-12-27 15:33:24.556562+00:00",
+      "inputs": {
+        "visit": {
+          "slot": "09:00",
+          "tech": 1,
+          "status": "pending",
+          "details": null,
+          "awaiting": null,
+          "appliance": "Refrigerator"
+        },
+        "key": "1",
+        "text": "My refrigerator is not cooling. Near Central Mall. Please come at 9 AM.",
+        "available": {
+          "11:00": [],
+          "14:00": [
+            3
+          ],
+          "16:00": [
+            3
+          ]
+        },
+        "next_customer": "Sara Roy",
+        "path": [
+          "Calling agent"
+        ],
+        "action": "collect",
+        "method": "Keypad"
+      },
+      "outputs": {
+        "extraction": {
+          "intent": "details",
+          "issue": "My refrigerator is not cooling",
+          "landmark": "Central Mall",
+          "slot": "09:00",
+          "answer": null,
+          "source": null,
+          "method": "LangChain · gpt-oss:20b"
+        },
+        "method": "LangChain · gpt-oss:20b",
+        "source": null,
+        "path": [
+          "Calling agent",
+          "Detail agent"
+        ]
+      },
+      "tags": [
+        "graph:step:2"
+      ],
+      "error": null,
+      "child_runs": [
+        {
+          "id": "01a2b822-9143-74af-8860-34885bce0c1c",
+          "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+          "parent_run_id": "01a2b822-9143-74af-8860-3487685676cb",
+          "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b.20261227T153322883345Z01a2b822-9143-74af-8860-3487685676cb.20261227T153322883475Z01a2b822-9143-74af-8860-34885bce0c1c",
+          "name": "RunnableSequence",
+          "run_type": "chain",
+          "start_time": "2026-12-27 15:33:22.883475+00:00",
+          "end_time": "2026-12-27 15:33:24.556525+00:00",
+          "inputs": {},
+          "outputs": {},
+          "tags": [
+            "seq:step:1"
+          ],
+          "error": null,
+          "child_runs": [
+            {
+              "id": "01a2b822-9143-74af-8860-34897f2443b4",
+              "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+              "parent_run_id": "01a2b822-9143-74af-8860-34885bce0c1c",
+              "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b.20261227T153322883345Z01a2b822-9143-74af-8860-3487685676cb.20261227T153322883475Z01a2b822-9143-74af-8860-34885bce0c1c.20261227T153322883547Z01a2b822-9143-74af-8860-34897f2443b4",
+              "name": "ChatPromptTemplate",
+              "run_type": "prompt",
+              "start_time": "2026-12-27 15:33:22.883547+00:00",
+              "end_time": "2026-12-27 15:33:22.883682+00:00",
+              "inputs": {},
+              "outputs": {},
+              "tags": [
+                "seq:step:1"
+              ],
+              "error": null,
+              "child_runs": []
+            },
+            {
+              "id": "01a2b822-9143-74af-8860-348ab34e54f3",
+              "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+              "parent_run_id": "01a2b822-9143-74af-8860-34885bce0c1c",
+              "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b.20261227T153322883345Z01a2b822-9143-74af-8860-3487685676cb.20261227T153322883475Z01a2b822-9143-74af-8860-34885bce0c1c.20261227T153322883976Z01a2b822-9143-74af-8860-348ab34e54f3",
+              "name": "ChatOllama",
+              "run_type": "llm",
+              "start_time": "2026-12-27 15:33:22.883976+00:00",
+              "end_time": "2026-12-27 15:33:24.556244+00:00",
+              "inputs": {},
+              "outputs": {},
+              "tags": [
+                "seq:step:2"
+              ],
+              "error": null,
+              "child_runs": []
+            },
+            {
+              "id": "01a2b822-97cc-768d-baa7-63ee4d90aeba",
+              "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+              "parent_run_id": "01a2b822-9143-74af-8860-34885bce0c1c",
+              "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b.20261227T153322883345Z01a2b822-9143-74af-8860-3487685676cb.20261227T153322883475Z01a2b822-9143-74af-8860-34885bce0c1c.20261227T153324556348Z01a2b822-97cc-768d-baa7-63ee4d90aeba",
+              "name": "PydanticOutputParser",
+              "run_type": "parser",
+              "start_time": "2026-12-27 15:33:24.556348+00:00",
+              "end_time": "2026-12-27 15:33:24.556514+00:00",
+              "inputs": {},
+              "outputs": {},
+              "tags": [
+                "seq:step:3"
+              ],
+              "error": null,
+              "child_runs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01a2b822-97cc-768d-baa7-63efedf9159a",
+      "trace_id": "01a2b822-9142-7491-9e60-528c5429812b",
+      "parent_run_id": "01a2b822-9142-7491-9e60-528c5429812b",
+      "dotted_order": "20261227T153322882729Z01a2b822-9142-7491-9e60-528c5429812b.20261227T153324556780Z01a2b822-97cc-768d-baa7-63efedf9159a",
+      "name": "decision",
+      "run_type": "chain",
+      "start_time": "2026-12-27 15:33:24.556780+00:00",
+      "end_time": "2026-12-27 15:33:24.557945+00:00",
+      "inputs": {
+        "visit": {
+          "slot": "09:00",
+          "tech": 1,
+          "status": "pending",
+          "details": null,
+          "awaiting": null,
+          "appliance": "Refrigerator"
+        },
+        "key": "1",
+        "text": "My refrigerator is not cooling. Near Central Mall. Please come at 9 AM.",
+        "available": {
+          "11:00": [],
+          "14:00": [
+            3
+          ],
+          "16:00": [
+            3
+          ]
+        },
+        "next_customer": "Sara Roy",
+        "path": [
+          "Calling agent",
+          "Detail agent"
+        ],
+        "action": "collect",
+        "extraction": {
+          "intent": "details",
+          "issue": "My refrigerator is not cooling",
+          "landmark": "Central Mall",
+          "slot": "09:00",
+          "answer": null,
+          "source": null,
+          "method": "LangChain · gpt-oss:20b"
+        },
+        "method": "LangChain · gpt-oss:20b",
+        "source": null
+      },
+      "outputs": {},
+      "tags": [
+        "graph:step:3"
+      ],
+      "error": "AvailabilityError('Missing availability for the requested time. No booking made.')",
+      "child_runs": []
+    }
+  ]
+}

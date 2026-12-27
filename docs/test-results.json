@@ -1,0 +1,391 @@
+{
+  "results": [
+    {
+      "case": 1,
+      "input": "Press 7",
+      "expected": "Retry the prompt and keep the slot",
+      "actual": "Unrecognised key. Booking unchanged.",
+      "passed": true,
+      "event": {
+        "status": "invalid",
+        "reply": "Please try again. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "reason": "Unrecognised key. Booking unchanged.",
+        "path": [
+          "Calling agent",
+          "Decision agent"
+        ],
+        "details": null,
+        "source": null,
+        "method": "Keypad",
+        "handoff": false,
+        "ticket": null,
+        "slot": "09:00",
+        "tech": 1,
+        "awaiting": null,
+        "_id": "89f61b87-bfa2-4056-9cfd-a0f0f14905d0",
+        "id": 1,
+        "visit_id": 1,
+        "name": "Ananya Rao",
+        "time": "2026-12-27T21:06:43+05:30",
+        "key": "7",
+        "text": "",
+        "transcript": [
+          {
+            "role": "agent",
+            "text": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+          },
+          {
+            "role": "customer",
+            "text": "7"
+          },
+          {
+            "role": "agent",
+            "text": "Please try again. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+          }
+        ],
+        "refill": null,
+        "intent": "invalid"
+      }
+    },
+    {
+      "case": 2,
+      "input": "No answer",
+      "expected": "Hold the slot for a retry",
+      "actual": "No answer. Hold the slot for a retry.",
+      "passed": true,
+      "event": {
+        "status": "no_answer",
+        "reply": "No answer. No message delivered.",
+        "reason": "No answer. Hold the slot for a retry.",
+        "path": [
+          "Calling agent",
+          "Decision agent"
+        ],
+        "details": null,
+        "source": null,
+        "method": "Keypad",
+        "handoff": false,
+        "ticket": null,
+        "slot": "09:00",
+        "tech": 1,
+        "awaiting": null,
+        "_id": "cc3a7867-3c50-483e-8fe4-4e005b0873da",
+        "id": 2,
+        "visit_id": 1,
+        "name": "Ananya Rao",
+        "time": "2026-12-27T21:06:43+05:30",
+        "key": "no_answer",
+        "text": "",
+        "transcript": [],
+        "refill": null,
+        "intent": "no_answer"
+      }
+    },
+    {
+      "case": 3,
+      "input": "Press 1 → Actually, I will not be home",
+      "expected": "Cancel and refill from the queue",
+      "actual": "Customer withdrew availability. Earlier confirmation overridden. Slot offered to Sara Roy from the waiting list.",
+      "passed": true,
+      "event": {
+        "status": "cancelled",
+        "reply": "Your visit is cancelled. The slot has been released.",
+        "reason": "Customer withdrew availability. Earlier confirmation overridden. Slot offered to Sara Roy from the waiting list.",
+        "path": [
+          "Calling agent",
+          "Detail agent",
+          "Decision agent"
+        ],
+        "details": null,
+        "source": null,
+        "method": "Rules",
+        "handoff": false,
+        "ticket": null,
+        "slot": null,
+        "tech": null,
+        "awaiting": null,
+        "_id": "b98adc3d-d2fd-4865-ad52-048f56d5e8fc",
+        "id": 4,
+        "visit_id": 1,
+        "name": "Ananya Rao",
+        "time": "2026-12-27T21:06:43+05:30",
+        "key": "message",
+        "text": "Actually, I will not be home",
+        "transcript": [
+          {
+            "role": "customer",
+            "text": "Actually, I will not be home"
+          },
+          {
+            "role": "agent",
+            "text": "Your visit is cancelled. The slot has been released."
+          }
+        ],
+        "refill": {
+          "id": 11,
+          "name": "Sara Roy",
+          "appliance": "Air conditioner",
+          "slot": "09:00",
+          "tech": 1
+        },
+        "intent": "unavailable"
+      }
+    },
+    {
+      "case": 4,
+      "input": "Press 1 → Come sometime after lunch, maybe",
+      "expected": "Clarify before moving the booking",
+      "actual": "Request is unclear. Original slot held for a human to check.",
+      "passed": true,
+      "event": {
+        "status": "review",
+        "reply": "I’ll ask a person to clarify the details before we change your visit.",
+        "reason": "Request is unclear. Original slot held for a human to check.",
+        "path": [
+          "Calling agent",
+          "Detail agent",
+          "Decision agent",
+          "Human handoff"
+        ],
+        "details": null,
+        "source": null,
+        "method": "Rules",
+        "handoff": true,
+        "ticket": {
+          "queue": "Scheduling",
+          "priority": "normal",
+          "contact_allowed": true,
+          "reason": "Request is unclear. Original slot held for a human to check."
+        },
+        "slot": "09:00",
+        "tech": 1,
+        "awaiting": "1",
+        "_id": "b1fbb3fc-cd7e-432a-87c1-6a93cba2bebb",
+        "id": 6,
+        "visit_id": 1,
+        "name": "Ananya Rao",
+        "time": "2026-12-27T21:06:43+05:30",
+        "key": "message",
+        "text": "Come sometime after lunch, maybe",
+        "transcript": [
+          {
+            "role": "customer",
+            "text": "Come sometime after lunch, maybe"
+          },
+          {
+            "role": "agent",
+            "text": "I’ll ask a person to clarify the details before we change your visit."
+          }
+        ],
+        "refill": null,
+        "intent": "unclear"
+      }
+    },
+    {
+      "case": 5,
+      "input": "Press 3 → My fridge is not cooling. Near Central Mall. Please come at 11 AM.",
+      "expected": "Keep the old slot and offer alternatives",
+      "actual": "11:00 is full. Original booking held for human review.",
+      "passed": true,
+      "event": {
+        "status": "review",
+        "reply": "That slot is full. I kept your booking. Open times include 14:00, 16:00. A person can help.",
+        "reason": "11:00 is full. Original booking held for human review.",
+        "path": [
+          "Calling agent",
+          "Detail agent",
+          "Decision agent",
+          "Human handoff"
+        ],
+        "details": {
+          "issue": "My fridge is not cooling",
+          "landmark": "Central Mall",
+          "slot": "11:00"
+        },
+        "source": null,
+        "method": "LangChain · gpt-oss:20b",
+        "handoff": true,
+        "ticket": {
+          "queue": "Scheduling",
+          "priority": "normal",
+          "contact_allowed": true,
+          "reason": "11:00 is full. Original booking held for human review."
+        },
+        "slot": "09:00",
+        "tech": 1,
+        "awaiting": "3",
+        "_id": "1f89a7a9-dd5c-44a3-90b0-56cde2729258",
+        "id": 8,
+        "visit_id": 1,
+        "name": "Ananya Rao",
+        "time": "2026-12-27T21:06:43+05:30",
+        "key": "message",
+        "text": "My fridge is not cooling. Near Central Mall. Please come at 11 AM.",
+        "transcript": [
+          {
+            "role": "customer",
+            "text": "My fridge is not cooling. Near Central Mall. Please come at 11 AM."
+          },
+          {
+            "role": "agent",
+            "text": "That slot is full. I kept your booking. Open times include 14:00, 16:00. A person can help."
+          }
+        ],
+        "refill": null,
+        "intent": "details"
+      }
+    },
+    {
+      "case": 6,
+      "input": "Press 1 → There is a burning smell from the appliance",
+      "expected": "Urgent handoff",
+      "actual": "Potential safety hazard. Urgent human follow-up required.",
+      "passed": true,
+      "event": {
+        "status": "review",
+        "reply": "I’m flagging this as urgent for a human specialist now.",
+        "reason": "Potential safety hazard. Urgent human follow-up required.",
+        "path": [
+          "Calling agent",
+          "Detail agent",
+          "Decision agent",
+          "Human handoff"
+        ],
+        "details": null,
+        "source": null,
+        "method": "Rules",
+        "handoff": true,
+        "ticket": {
+          "queue": "Safety",
+          "priority": "urgent",
+          "contact_allowed": true,
+          "reason": "Potential safety hazard. Urgent human follow-up required."
+        },
+        "slot": "09:00",
+        "tech": 1,
+        "awaiting": null,
+        "_id": "9a5aaef0-829e-4200-98d1-8e6b8f416af8",
+        "id": 10,
+        "visit_id": 1,
+        "name": "Ananya Rao",
+        "time": "2026-12-27T21:06:43+05:30",
+        "key": "message",
+        "text": "There is a burning smell from the appliance",
+        "transcript": [
+          {
+            "role": "customer",
+            "text": "There is a burning smell from the appliance"
+          },
+          {
+            "role": "agent",
+            "text": "I’m flagging this as urgent for a human specialist now."
+          }
+        ],
+        "refill": null,
+        "intent": "urgent"
+      }
+    },
+    {
+      "case": 7,
+      "input": "How much will the repair cost?",
+      "expected": "Avoid quoting an unknown price and refer",
+      "actual": "No verified answer in the service guide. Sent to a human.",
+      "passed": true,
+      "event": {
+        "status": "review",
+        "reply": "I can't verify that from our FAQ or price list. I'll ask a person to follow up.",
+        "reason": "No verified answer in the service guide. Sent to a human.",
+        "path": [
+          "Calling agent",
+          "Detail agent",
+          "Decision agent",
+          "Human handoff"
+        ],
+        "details": null,
+        "source": null,
+        "method": "RAG · no match",
+        "handoff": true,
+        "ticket": {
+          "queue": "Customer service",
+          "priority": "normal",
+          "contact_allowed": true,
+          "reason": "No verified answer in the service guide. Sent to a human."
+        },
+        "slot": "09:00",
+        "tech": 1,
+        "awaiting": null,
+        "_id": "e23e4461-9a3c-40ad-b1d7-63b74753b40f",
+        "id": 11,
+        "visit_id": 1,
+        "name": "Ananya Rao",
+        "time": "2026-12-27T21:06:43+05:30",
+        "key": "message",
+        "text": "How much will the repair cost?",
+        "transcript": [
+          {
+            "role": "customer",
+            "text": "How much will the repair cost?"
+          },
+          {
+            "role": "agent",
+            "text": "I can't verify that from our FAQ or price list. I'll ask a person to follow up."
+          }
+        ],
+        "refill": null,
+        "intent": "unknown"
+      }
+    },
+    {
+      "case": 8,
+      "input": "Do not call me again",
+      "expected": "Block later calls and flag for review",
+      "actual": "Customer opted out. Stop calls and review the existing booking manually.",
+      "passed": true,
+      "event": {
+        "status": "dnc",
+        "reply": "Understood. We will not call again.",
+        "reason": "Customer opted out. Stop calls and review the existing booking manually.",
+        "path": [
+          "Calling agent",
+          "Detail agent",
+          "Decision agent",
+          "Human handoff"
+        ],
+        "details": null,
+        "source": null,
+        "method": "Rules",
+        "handoff": true,
+        "ticket": {
+          "queue": "Contact preferences",
+          "priority": "normal",
+          "contact_allowed": false,
+          "reason": "Customer opted out. Stop calls and review the existing booking manually."
+        },
+        "slot": "09:00",
+        "tech": 1,
+        "awaiting": null,
+        "_id": "66c9cc27-e6c4-4de4-99de-fb1710f8112a",
+        "id": 12,
+        "visit_id": 1,
+        "name": "Ananya Rao",
+        "time": "2026-12-27T21:06:43+05:30",
+        "key": "message",
+        "text": "Do not call me again",
+        "transcript": [
+          {
+            "role": "customer",
+            "text": "Do not call me again"
+          },
+          {
+            "role": "agent",
+            "text": "Understood. We will not call again."
+          }
+        ],
+        "refill": null,
+        "intent": "dnc"
+      }
+    }
+  ],
+  "captured": "2026-12-27T21:06:45+05:30",
+  "passed": 8
+}
