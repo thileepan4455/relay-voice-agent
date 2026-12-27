@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="flow-title flow-desc">
+<title id="flow-title">How a repair call becomes a booking decision</title><desc id="flow-desc">Relay passes mock calls through a LangGraph workflow. Customers can confirm, cancel or change a visit. The detail agent reads replies. The decision agent schedules work or hands it to a person.</desc>
+<rect x="0" y="0" width="1280" height="760" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="42" y="29" width="32" height="32" rx="9" fill="#2856e6" stroke="none" stroke-width="1"/>
+<g transform="translate(48 35) scale(0.8333333333333334)">
+<path d="M3 10v4M7.5 5v14M12 2v20M16.5 7v10M21 10v4" fill="none" stroke="white" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="84" y="52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.5">Relay</text>
+<path d="M155 36v18" fill="none" stroke="#dce5ee" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="175" y="50" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2856e6" text-anchor="start" letter-spacing="1.6">LANGGRAPH WORKFLOW</text>
+<text x="1236" y="50" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#60758c" text-anchor="end" letter-spacing="1.6">01 / 02</text>
+<text x="42" y="107" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-1.25">How a repair call becomes a booking decision</text>
+<text x="44" y="141" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Tomorrow’s dispatch starts with 10 mock visits, 3 technicians and 4 customers on the waiting list. All times use IST.</text>
+<path d="M211 224v-24q0-10 10-10H1059q10 0 10 10" fill="none" stroke="#60758c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M1069 200L1069 222" fill="none" stroke="#60758c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(1069 222) rotate(90)" fill="none" stroke="#60758c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="368" y="170" width="544" height="38" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="640" y="195" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#4a6078" text-anchor="middle" letter-spacing="0">Skip extraction on cancellation, an invalid key or no reply</text>
+<rect x="42" y="226" width="338" height="270" rx="17" fill="white" stroke="#dce5ee" stroke-width="1.5"/>
+<rect x="62" y="247" width="46" height="46" rx="13" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<g transform="translate(73 258) scale(1.0)">
+<path d="M8 3l2 5-2.6 2.4a15 15 0 0 0 6.2 6.2L16 14l5 2v3a2 2 0 0 1-2 2C10.2 20.6 3.4 13.8 3 5a2 2 0 0 1 2-2Z M14 3a8 8 0 0 1 7 7M14 7a4 4 0 0 1 3 3" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="122" y="260" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#2856e6" text-anchor="start" letter-spacing="1.6">01    INPUT</text>
+<text x="122" y="289" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.6">Calling agent</text>
+<path d="M62 312h298" fill="none" stroke="#dce5ee" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="471" y="226" width="338" height="270" rx="17" fill="white" stroke="#dce5ee" stroke-width="1.5"/>
+<rect x="491" y="247" width="46" height="46" rx="13" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<g transform="translate(502 258) scale(1.0)">
+<path d="M10 19H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-3v3l-6-3ZM7 9h10M7 14h7" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="551" y="260" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#2856e6" text-anchor="start" letter-spacing="1.6">02    LANGCHAIN</text>
+<text x="551" y="289" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.6">Detail agent</text>
+<path d="M491 312h298" fill="none" stroke="#dce5ee" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="900" y="226" width="338" height="270" rx="17" fill="white" stroke="#dce5ee" stroke-width="1.5"/>
+<rect x="920" y="247" width="46" height="46" rx="13" fill="#e7f7f2" stroke="none" stroke-width="1"/>
+<g transform="translate(931 258) scale(1.0)">
+<path d="M4 5h16a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1ZM8 3v4M16 3v4M3 10h18M9 15l2 2 4-4" fill="none" stroke="#007b64" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="980" y="260" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#007b64" text-anchor="start" letter-spacing="1.6">03    SCHEDULING</text>
+<text x="980" y="289" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.6">Decision agent</text>
+<path d="M920 312h298" fill="none" stroke="#dce5ee" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M390 355L461 355" fill="none" stroke="#2856e6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(461 355) rotate(0)" fill="none" stroke="#2856e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="398.0" y="314" width="54" height="26" rx="8" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<text x="425" y="332" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#2856e6" text-anchor="middle" letter-spacing="0">Text</text>
+<path d="M819 355L890 355" fill="none" stroke="#007b64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(890 355) rotate(0)" fill="none" stroke="#007b64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="824.0" y="314" width="62" height="26" rx="8" fill="#e7f7f2" stroke="none" stroke-width="1"/>
+<text x="855" y="332" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#007b64" text-anchor="middle" letter-spacing="0">JSON</text>
+<rect x="64" y="325" width="26" height="29" rx="6" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<text x="77" y="346" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#2856e6" text-anchor="middle" letter-spacing="0">1</text>
+<text x="104" y="347" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">Confirm tomorrow’s visit</text>
+<rect x="64" y="361" width="26" height="29" rx="6" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<text x="77" y="382" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#2856e6" text-anchor="middle" letter-spacing="0">2</text>
+<text x="104" y="383" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">Cancel the booking</text>
+<rect x="64" y="397" width="26" height="29" rx="6" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<text x="77" y="418" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#2856e6" text-anchor="middle" letter-spacing="0">3</text>
+<text x="104" y="419" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">Request a different time</text>
+<text x="64" y="466" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Log every key and missed call.</text>
+<text x="493" y="347" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">Read English or Hindi replies.</text>
+<text x="493" y="376" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">Extract the issue, landmark</text>
+<text x="493" y="403" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">and preferred time as JSON.</text>
+<text x="493" y="443" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Use RAG to retrieve answers</text>
+<text x="493" y="468" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">from the FAQ and price list.</text>
+<text x="922" y="347" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">Check technician availability.</text>
+<text x="922" y="376" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">Offer each freed slot to the</text>
+<text x="922" y="403" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#10253e" text-anchor="start" letter-spacing="0">next customer in line.</text>
+<text x="922" y="443" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Record a one-line reason</text>
+<text x="922" y="468" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">for every outcome.</text>
+<path d="M1069 496V530H214" fill="none" stroke="#60758c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="214" cy="530" r="4" fill="#2856e6"/>
+<path d="M214 533L214 556" fill="none" stroke="#2856e6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(214 556) rotate(90)" fill="none" stroke="#2856e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="530" r="4" fill="#007b64"/>
+<path d="M640 533L640 556" fill="none" stroke="#007b64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(640 556) rotate(90)" fill="none" stroke="#007b64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1069" cy="530" r="4" fill="#bb472c"/>
+<path d="M1069 533L1069 556" fill="none" stroke="#bb472c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(1069 556) rotate(90)" fill="none" stroke="#bb472c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="42" y="566" width="356" height="158" rx="16" fill="#edf3ff" stroke="none" stroke-width="1"/>
+<rect x="424" y="566" width="404" height="158" rx="16" fill="#e7f7f2" stroke="none" stroke-width="1"/>
+<rect x="854" y="566" width="384" height="158" rx="16" fill="#fff0eb" stroke="none" stroke-width="1"/>
+<g transform="translate(63 588) scale(1.0)">
+<path d="M6 3h9l4 4v14H5V3h1ZM14 3v5h5M9 12h6M9 16h6" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="98" y="607" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.2">Keep the visit</text>
+<text x="63" y="639" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">An invalid key or missed call</text>
+<text x="63" y="665" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">leaves the original slot in place.</text>
+<g transform="translate(447 588) scale(1.0)">
+<path d="M4 5h16a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1ZM8 3v4M16 3v4M3 10h18M9 15l2 2 4-4" fill="none" stroke="#007b64" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="482" y="607" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.2">Update the schedule</text>
+<text x="447" y="639" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Confirm, move or cancel a visit.</text>
+<text x="447" y="665" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Never double-book a technician.</text>
+<g transform="translate(876 588) scale(1.0)">
+<path d="M4 12a8 8 0 1 1 16 0v6a3 3 0 0 1-3 3h-4M4 12h3v6H5a1 1 0 0 1-1-1ZM20 12h-3v6h3ZM11 21h3" fill="none" stroke="#bb472c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="911" y="607" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.2">Hand off to a person</text>
+<text x="876" y="639" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Flag hazards, vague times, full slots</text>
+<text x="876" y="665" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">or questions the FAQ cannot answer.</text>
+<text x="63" y="701" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#2856e6" text-anchor="start" letter-spacing="0">An opt-out stops further calls.</text>
+<text x="447" y="701" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#007b64" text-anchor="start" letter-spacing="0">Write the result to PostgreSQL.</text>
+<text x="876" y="701" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#bb472c" text-anchor="start" letter-spacing="0">Log the handoff in MongoDB.</text>
+</svg>

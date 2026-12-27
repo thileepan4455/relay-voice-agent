@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Relay · Call desk</title>
+    <link rel="icon" href="/static/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/site.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar frame">
+        <a class="brand" aria-label="Relay call desk" href="#desk"
+          ><img src="/static/mark.svg" width="35" height="35" alt="" />Relay</a
+        >
+        <nav aria-label="Workspace"></nav>
+        <div id="tools"></div>
+      </div>
+    </header>
+    <main class="frame" id="main"><div class="empty">Connecting to the repair desk…</div></main>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

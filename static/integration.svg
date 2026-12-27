@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="integration-title integration-desc">
+<title id="integration-title">Connecting Relay to a booking platform</title><desc id="integration-desc">Production design for linking an appointment platform, Relay and a telephony provider. The current prototype simulates these calls. The proposed integration handles retries, version conflicts and delivery failures.</desc>
+<rect x="0" y="0" width="1280" height="760" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="42" y="29" width="32" height="32" rx="9" fill="#2856e6" stroke="none" stroke-width="1"/>
+<g transform="translate(48 35) scale(0.8333333333333334)">
+<path d="M3 10v4M7.5 5v14M12 2v20M16.5 7v10M21 10v4" fill="none" stroke="white" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="84" y="52" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.5">Relay</text>
+<path d="M155 36v18" fill="none" stroke="#dce5ee" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="175" y="50" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2856e6" text-anchor="start" letter-spacing="1.6">INTEGRATION DESIGN</text>
+<text x="1236" y="50" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#60758c" text-anchor="end" letter-spacing="1.6">02 / 02</text>
+<text x="42" y="107" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-1.25">Connecting Relay to a booking platform</text>
+<text x="44" y="141" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">The demo simulates calls with POST /api/call. The production design below adds a booking API and a phone provider.</text>
+<rect x="42" y="175" width="268" height="49" rx="12" fill="#10253e" stroke="none" stroke-width="1"/>
+<text x="176" y="207" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">Booking platform</text>
+<path d="M176 224V466" fill="none" stroke="#c8d4e2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="506" y="175" width="268" height="49" rx="12" fill="#2856e6" stroke="none" stroke-width="1"/>
+<text x="640" y="207" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">Relay service</text>
+<path d="M640 224V466" fill="none" stroke="#c8d4e2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="970" y="175" width="268" height="49" rx="12" fill="#10253e" stroke="none" stroke-width="1"/>
+<text x="1104" y="207" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">Phone provider</text>
+<path d="M1104 224V466" fill="none" stroke="#c8d4e2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M623 267L179 267" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(179 267) rotate(180)" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="267" r="14" fill="#2856e6"/>
+<text x="640" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">1</text>
+<text x="408.0" y="256" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#2856e6" text-anchor="middle" letter-spacing="0">GET /visits?date=YYYY-MM-DD</text>
+<path d="M657 317L1101 317" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(1101 317) rotate(0)" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="317" r="14" fill="#2856e6"/>
+<text x="640" y="322" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">2</text>
+<text x="872.0" y="306" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#2856e6" text-anchor="middle" letter-spacing="0">POST /calls</text>
+<path d="M1087 367L643 367" fill="none" stroke="#007b64" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(643 367) rotate(180)" fill="none" stroke="#007b64" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1104" cy="367" r="14" fill="#007b64"/>
+<text x="1104" y="372" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">3</text>
+<text x="872.0" y="356" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#007b64" text-anchor="middle" letter-spacing="0">POST /webhooks/calls</text>
+<path d="M623 417L179 417" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(179 417) rotate(180)" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="417" r="14" fill="#2856e6"/>
+<text x="640" y="422" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">4</text>
+<text x="408.0" y="406" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#2856e6" text-anchor="middle" letter-spacing="0">PATCH /visits/{id}</text>
+<path d="M623 467L179 467" fill="none" stroke="#bb472c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -5L0 0L-8 5" transform="translate(179 467) rotate(180)" fill="none" stroke="#bb472c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="467" r="14" fill="#bb472c"/>
+<text x="640" y="472" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="white" text-anchor="middle" letter-spacing="0">5</text>
+<text x="408.0" y="456" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#bb472c" text-anchor="middle" letter-spacing="0">POST /cases</text>
+<text x="870" y="266" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="middle" letter-spacing="0">Fetch visits, available slots and booking versions.</text>
+<text x="409" y="316" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="middle" letter-spacing="0">Skip customers who opted out.</text>
+<text x="409" y="366" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="middle" letter-spacing="0">Verify the signature and ignore duplicate event IDs.</text>
+<text x="870" y="416" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="middle" letter-spacing="0">Send If-Match with the original booking version.</text>
+<text x="870" y="466" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="middle" letter-spacing="0">Send flagged cases and reasons to a dispatcher.</text>
+<rect x="42" y="493" width="587" height="238" rx="16" fill="#f6f9fc" stroke="#dce5ee" stroke-width="1"/>
+<rect x="651" y="493" width="587" height="238" rx="16" fill="#f6f9fc" stroke="#dce5ee" stroke-width="1"/>
+<g transform="translate(64 514) scale(1.0)">
+<path d="M3 6a9 3.5 0 1 0 18 0 9 3.5 0 1 0-18 0ZM3 6v12a9 3.5 0 0 0 18 0V6M3 12a9 3.5 0 0 0 18 0" fill="none" stroke="#2856e6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="101" y="534" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.4">What Relay stores</text>
+<g transform="translate(673 514) scale(1.0)">
+<path d="M4 10a8 8 0 0 1 14-3l2 3m-5 0h5V5M20 14a8 8 0 0 1-14 3l-2-3m5 0H4v5" fill="none" stroke="#007b64" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="710" y="534" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="-0.4">Failure handling</text>
+<text x="65" y="573" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#2856e6" text-anchor="start" letter-spacing="0">PostgreSQL</text>
+<text x="65" y="601" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">customers, technicians, visits, waiting_list and call_responses.</text>
+<text x="65" y="625" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Allow only one visit per technician, date and time slot.</text>
+<text x="65" y="666" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#2856e6" text-anchor="start" letter-spacing="0">MongoDB</text>
+<text x="65" y="693" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">relay_calls holds transcripts, extracted JSON, decisions</text>
+<text x="65" y="716" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">and handoffs linked to the booking by visit ID.</text>
+<circle cx="681" cy="568" r="3.5" fill="#007b64"/>
+<text x="696" y="573" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="0">Timeout or temporary provider error</text>
+<text x="696" y="597" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Retry with the same ID and backoff. Stop after 3 tries.</text>
+<circle cx="681" cy="628" r="3.5" fill="#007b64"/>
+<text x="696" y="633" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="0">Booking version conflict</text>
+<text x="696" y="657" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Reload availability before proposing a new time.</text>
+<circle cx="681" cy="688" r="3.5" fill="#007b64"/>
+<text x="696" y="693" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#10253e" text-anchor="start" letter-spacing="0">MongoDB unavailable</text>
+<text x="696" y="717" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#4a6078" text-anchor="start" letter-spacing="0">Replay pending records from the PostgreSQL outbox.</text>
+</svg>
