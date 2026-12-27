@@ -1,0 +1,34 @@
+name: relay-repair-demo
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: relay
+      POSTGRES_DB: relay
+      POSTGRES_PASSWORD: ${RELAY_PASSWORD:?Set RELAY_PASSWORD in .env first}
+    ports:
+      - "127.0.0.1:55438:5432"
+    volumes:
+      - relay_pg:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "relay", "-d", "relay"]
+      interval: 3s
+      timeout: 5s
+      retries: 35
+  mongo:
+    image: mongo:8
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: relay
+      MONGO_INITDB_ROOT_PASSWORD: ${RELAY_PASSWORD:?Set RELAY_PASSWORD in .env first}
+    ports:
+      - "127.0.0.1:57038:27017"
+    volumes:
+      - relay_mongo:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 4s
+      timeout: 6s
+      retries: 35
+volumes:
+  relay_pg:
+  relay_mongo:

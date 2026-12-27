@@ -1,0 +1,10 @@
+{"input":{"appliance":"Refrigerator","text":"Fridge not cooling, near Central Mall, after 2 PM."},"output":{"issue":"Fridge not cooling","landmark":"Central Mall","slot":"14:00"}}
+{"input":{"appliance":"Washing machine","text":"मशीन से पानी टपक रहा है, सिटी स्कूल के पास, शाम 4 बजे।"},"output":{"issue":"मशीन से पानी टपक रहा है","landmark":"सिटी स्कूल","slot":"16:00"}}
+{"input":{"appliance":"Air conditioner","text":"AC is making a rattling noise. Near Sunrise Clinic. Please come at 9 AM."},"output":{"issue":"AC is making a rattling noise","landmark":"Sunrise Clinic","slot":"09:00"}}
+{"input":{"appliance":"Refrigerator","text":"फ्रिज ठंडा नहीं कर रहा है। सेंट्रल मॉल के पास। दोपहर 2 बजे आएं।"},"output":{"issue":"फ्रिज ठंडा नहीं कर रहा है","landmark":"सेंट्रल मॉल","slot":"14:00"}}
+{"input":{"appliance":"Microwave","text":"The microwave is not heating, opposite City Park, 11 AM."},"output":{"issue":"The microwave is not heating","landmark":"City Park","slot":"11:00"}}
+{"input":{"appliance":"Dishwasher","text":"Dishwasher is leaking, beside Lake Road Library, at 4 PM."},"output":{"issue":"Dishwasher is leaking","landmark":"Lake Road Library","slot":"16:00"}}
+{"input":{"appliance":"Washing machine","text":"मशीन का ड्रम नहीं घूम रहा है। रेलवे स्टेशन के सामने। सुबह 11 बजे।"},"output":{"issue":"मशीन का ड्रम नहीं घूम रहा है","landmark":"रेलवे स्टेशन","slot":"11:00"}}
+{"input":{"appliance":"Air conditioner","text":"एसी से आवाज आ रही है, गांधी पार्क के पास, सुबह 9 बजे।"},"output":{"issue":"एसी से आवाज आ रही है","landmark":"गांधी पार्क","slot":"09:00"}}
+{"input":{"appliance":"Water heater","text":"गीज़र से पानी रिस रहा है, पोस्ट ऑफिस के पास, दोपहर २ बजे।"},"output":{"issue":"गीज़र से पानी रिस रहा है","landmark":"पोस्ट ऑफिस","slot":"14:00"}}
+{"input":{"appliance":"Refrigerator","text":"Near Clock Tower, the freezer stopped working. Come at 16:00."},"output":{"issue":"the freezer stopped working","landmark":"Clock Tower","slot":"16:00"}}
